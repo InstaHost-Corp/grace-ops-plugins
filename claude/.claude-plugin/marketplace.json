@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "instahost-grace",
+  "description": "GRACE Ops governed capabilities for Claude Code",
+  "owner": {
+    "name": "InstaHost",
+    "email": "support@insta.host"
+  },
+  "plugins": [
+    {
+      "name": "grace-ops",
+      "description": "Governed GRACE Ops onboarding and hosted entitlement check. Capability is exposed only after a live, tenant-specific entitlement check passes.",
+      "category": "productivity",
+      "source": "./plugins/grace-ops"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "instahost-grace",
+  "metadata": {
+    "description": "GRACE Ops governed capabilities for GitHub Copilot CLI",
+    "version": "1.0.0"
+  },
+  "owner": {
+    "name": "InstaHost",
+    "email": "support@insta.host"
+  },
+  "plugins": [
+    {
+      "name": "grace-ops",
+      "source": "plugins/grace-ops",
+      "description": "Governed GRACE Ops onboarding and hosted entitlement check. Capability is exposed only after a live, tenant-specific entitlement check passes.",
+      "version": "0.1.0"
+    }
+  ]
+}

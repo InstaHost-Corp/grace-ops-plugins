@@ -1,0 +1,53 @@
+{
+  "name": "grace-ops",
+  "displayName": "GRACE Ops",
+  "version": "0.1.0",
+  "description": "Governed GRACE Ops capabilities for Claude Code, gated by a live hosted entitlement check",
+  "author": {
+    "name": "InstaHost",
+    "email": "support@insta.host"
+  },
+  "license": "Proprietary",
+  "keywords": ["grace", "governance", "entitlement"],
+  "mcpServers": {
+    "grace-ops": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server.py"],
+      "env": {
+        "GRACE_PORTAL_URL": "${user_config.portal_url}",
+        "GRACE_TENANT_ID": "${user_config.tenant_id}",
+        "GRACE_PORTAL_TOKEN": "${user_config.portal_token}",
+        "GRACE_RUNTIME_URL": "${user_config.runtime_url}",
+        "GRACE_ENTITLEMENT_ALLOW_HTTP": "${user_config.allow_http}"
+      }
+    }
+  },
+  "userConfig": {
+    "portal_url": {
+      "type": "string",
+      "title": "GRACE portal URL",
+      "description": "Base URL of the GRACE portal (https://...)"
+    },
+    "tenant_id": {
+      "type": "string",
+      "title": "GRACE tenant id",
+      "description": "Your GRACE tenant identifier"
+    },
+    "portal_token": {
+      "type": "string",
+      "title": "GRACE portal token",
+      "description": "Bearer token used for the entitlement check",
+      "sensitive": true
+    },
+    "runtime_url": {
+      "type": "string",
+      "title": "GRACE runtime URL",
+      "description": "Base URL of the GRACE runtime MCP endpoint (https://...)"
+    },
+    "allow_http": {
+      "type": "string",
+      "title": "Allow HTTP (local testing only)",
+      "description": "Set to 1 to allow http:// only for localhost; leave blank in production"
+    }
+  }
+}

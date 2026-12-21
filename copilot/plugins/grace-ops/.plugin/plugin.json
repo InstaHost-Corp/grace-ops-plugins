@@ -1,0 +1,12 @@
+{
+  "name": "grace-ops",
+  "description": "Governed GRACE Ops capabilities for GitHub Copilot CLI, gated by a live hosted entitlement check. Capability is exposed only after a live, tenant-specific entitlement check passes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "InstaHost",
+    "email": "support@insta.host"
+  },
+  "license": "Proprietary",
+  "keywords": ["grace", "governance", "entitlement", "mcp"],
+  "mcpServers": "./.mcp.json"
+}
